@@ -26,33 +26,32 @@ print(add)
         1: <integer:349> @7f5b203dc780
 ```
 
-## Tracing `.eval`
+## Tracing `.eval` with [[pdb]]
 
 ```py
-tr('add.eval(ctx)')
-```
-```
- --- modulename: metan, funcname: <module>
-<string>(1):  --- modulename: metan, funcname: eval
+add.eval(ctx)
 ```
 The `.eval(self,ctx)` method goes to compute the given object in the computational [[context]]. Context holds variables bindings, also can run as a stack or message queue. `Object.eval` call results in [[Error]] exception, other node types override this method to do real computation. 
+```py
+class Op(Active):
+    def eval(self, ctx):
+        greedy = []
+        for i in self.nest:
+            greedy.append(i.eval(ctx))
 ```
-metan.py(118):         if len(self.nest) == 2:
-metan.py(119):             lval = self.nest[0].eval(ctx)
- --- modulename: metan, funcname: eval
-metan.py(92):     def eval(self, ctx): return self
-metan.py(120):             rval = self.nest[1].eval(ctx)
- --- modulename: metan, funcname: eval
-metan.py(92):     def eval(self, ctx): return self
-metan.py(121):         if self.val == '+':
-metan.py(122):             return lval.add(rval, ctx)
- --- modulename: metan, funcname: add
-metan.py(109):         return Integer(self.val + that.val)
- --- modulename: metan, funcname: __init__
-metan.py(106):         Primitive.__init__(self, int(V))
- --- modulename: metan, funcname: __init__
-metan.py(17):         self.val = V
-metan.py(18):         self.slot = {}
-metan.py(19):         self.nest = []
->>> 
+Greedy computation used by default: all sub-operands must be eval()uated before computing the `Op`erator itself.
+```py
+        if self.val == '+':
+            sum = greedy[0]
+            for j in greedy[1:]:
+                sum = sum.add(j, ctx)
+            return sum
 ```
+`Op.eval()` redirects computation to special `Object` methods, corresponds to operator `.val`: `+ ~> .add`
+```py
+class Integer(Primitive):
+    def add(self, that, ctx):
+        return Integer(self.val + that.val)
+```
+New `Integer` will be created by used number in left operand's `self.val` and value in right operand's `that.val`. Original operands stays unchanged.
+
