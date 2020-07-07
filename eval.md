@@ -34,6 +34,9 @@ tr('add.eval(ctx)')
 ```
  --- modulename: metan, funcname: <module>
 <string>(1):  --- modulename: metan, funcname: eval
+```
+The `.eval(self,ctx)` method goes to compute the given object in the computational [[context]]. Context holds variables bindings, also can run as a stack or message queue. `Object.eval` call results in [[Error]] exception, other node types override this method to do real computation. 
+```
 metan.py(118):         if len(self.nest) == 2:
 metan.py(119):             lval = self.nest[0].eval(ctx)
  --- modulename: metan, funcname: eval
