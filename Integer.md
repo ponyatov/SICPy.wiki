@@ -2,7 +2,7 @@
 
 * [[Primitive]]
   * [[Number]]
-  * [[Integer]]
+    * [[Integer]]
 
 ```py
 class Integer(Primitive):
