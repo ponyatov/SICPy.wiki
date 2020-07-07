@@ -1,6 +1,6 @@
 # operators
 
-There is a set of generic operators for a graph structure construction. 
+There is a set of generic operators for a graph structure construction. They can be overridden in inherited node classes to provide specialized behavior.
 
 ```py
 # A[B]
