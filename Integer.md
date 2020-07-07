@@ -8,6 +8,11 @@
 
 ```py
 class Integer(Primitive):
-    def __init__(self,V):
+    def __init__(self, V):
         Primitive.__init__(self, int(V))
+
+    def add(self, that, ctx):
+        return Integer(self.val + that.val)
+    def sub(self, that, ctx):
+        return Integer(self.val - that.val)
 ```
