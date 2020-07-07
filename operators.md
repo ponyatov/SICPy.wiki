@@ -1,5 +1,7 @@
 # operators
 
+There is a set of generic operators for a graph structure construction. 
+
 ```py
 # A[B]
     def __getitem__(self, key):
