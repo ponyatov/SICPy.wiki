@@ -11,4 +11,6 @@ In effect, we write programs to conjure the spirits of the computer with our spe
 ## Programming in Lisp
 
 Lisp has scary syntax soup of parens, and considered died due to its strange syntax and low-level list semantics.
-To follow modern habits we can reimplement the Lisp power using other popular languages such as Python, to be compatible with the mainstream, to have any tons of tools, libraries, and frameworks integrated, but catch and save the magic force.
+To follow modern habits we can reimplement the Lisp power using other popular languages such as Python, to be compatible with the mainstream, to have any tons of tools, libraries, and frameworks integrated, but catch and save the magic force. 
+
+Hey, I hear the stomping adherents cavalry of the dark order. If you claim and protest, try to drag your favorite Racket or Scheme into a team developing any industrial product. You'll be beaten, and rewarded by a Haskell Sword in the worst case. The problem not in the language, but in its compatibility with developers' and contractors' habits, the ease of hiring, and integration with software stacks and frameworks. 
