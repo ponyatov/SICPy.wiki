@@ -16,3 +16,5 @@ class Object:
     def _type(self): return self.__class__.__name__.lower()
     def _val(self): return '%s' % self.val
 ```
+
+## [[dump]]
