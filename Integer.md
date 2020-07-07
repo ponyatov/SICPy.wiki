@@ -1,6 +1,7 @@
 # `Integer`
 
-* [[Number]]
+* [[Primitive]]
+  * [[Number]]
   * [[Integer]]
 
 ```py
