@@ -18,3 +18,4 @@ class Object:
 ```
 
 ## [[dump]]
+## [[operators]]
