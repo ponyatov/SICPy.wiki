@@ -7,3 +7,5 @@ https://github.com/ponyatov/SICPy/wiki
 
 * [[Intro]]
   * [[Frame model]]
+  * [[object graph]]
+    * [[Object]]
