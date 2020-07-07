@@ -1,6 +1,6 @@
 # `Object`
 
-`Object` is the base class for [[object graph]] nodes -- the universal data container, which can hold any scalar value, and work as any well-known data container including AST structure well-known in compiler design.
+`Object` is the base class for [[object graph]] nodes -- the universal data container, which can hold any scalar value, and work as any well-known data container including AST structure well-known in compiler design. This universality provides an ability to represent code in any programming languages, and object graph as a universal program/data representation.
 
 ```py
 class Object:
