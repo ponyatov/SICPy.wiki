@@ -3,6 +3,8 @@
 * [[Primitive]]
   * [[Number]]
     * [[Integer]]
+      * [[Hex]]
+      * [[Bin]]
 
 ```py
 class Integer(Primitive):
