@@ -1,4 +1,6 @@
-# `Objectt` dump
+# `Object` dump
+
+This subset of `Object` methods is required to show any subgraph in a human-readable form. The most compact and easy to read form is tabbed tree, with cycles marked with ` _/` suffix. As you can see below, every graph node is represented by a `<T:V>` header marked with hex id to differ nodes with the same type and value.
 
 ```py
 class Object:
