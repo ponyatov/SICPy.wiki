@@ -13,4 +13,9 @@ https://github.com/ponyatov/SICPy/wiki
 * [[Intro]]
   * [[Frame model]]
   * [[object graph]]
-    * [[Object]]
+* [[Object]]
+  * [[Primitive]]
+  * [[Active]]
+  * [[Meta]]
+  * [[IO]]
+
