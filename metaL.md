@@ -8,3 +8,4 @@
 
 On the other side, Python syntax requires a lot of additional input, for example, you must create every object obviously, including [[primitives|Primitive]] and [[operators|Operator]]. So, to make life a bit easier, `metaL` includes **optional [[parser]]** (see `parser.py`). Somebody ill will preach Lisp syntax, I myself prefer pythonic syntax which will be shown here. If you have a lot of fun with Java or C++ it's your turn to adapt the input format you want.
 
+It is also interesting to avoid seventy years old teletype and work without source code in text files but directly with data structures in memory. All tooling fixed on teletypes, and forces use files with the `git` to store and share your projects, but it is fun to do a few side steps and see what happens.
