@@ -5,3 +5,5 @@
 `metaL` is not a programming language in a text form, its native form in the [[object graph]], so it does not need any syntax parser, or storing programs in files. The primary storage for metaL programs is the RAM, which can be *optionally* backed by any key/value storage or RDBMS.
 
 *Parser not needed, there is no syntax*, as you should construct and manipulate `metaL` structures using any other programming language you feel handy and friendly for your own.
+
+On the other side, Python syntax requires a lot of additional input, for example, you must create every object obviously, including [[primitives|Primitive]] and [[operators|Operator]]. So, to make life a bit easier, `metaL` includes **optional parser** (see `parser.py`). 
