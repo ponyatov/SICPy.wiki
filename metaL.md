@@ -10,4 +10,4 @@ On the other side, Python syntax requires a lot of additional input, for example
 
 It is also interesting to avoid seventy years old teletype and work without source code in text files but directly with data structures in memory. All tooling fixed on teletypes, and forces use files with the `git` to store and share your projects, but it is fun to do a few side steps and see what happens.
 
-We all have a habit to use text commands, so some DDL/DML will be usable in place of complex visual design interface, but not be deceived: syntax is not a language, the language is its internal mechanics and programming paradigm.
+We all have a habit to use text commands, so some DDL/DML will be usable in place of complex visual design interface, but not be deceived: syntax is not a language, **the language is its internal mechanics and programming paradigm**.
