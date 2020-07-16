@@ -6,5 +6,5 @@
 
 *Parser not needed, there is no syntax*, as you should construct and manipulate `metaL` structures using any other programming language you feel handy and friendly for your own.
 
-On the other side, Python syntax requires a lot of additional input, for example, you must create every object obviously, including [[primitives|Primitive]] and [[operators|Operator]]. So, to make life a bit easier, `metaL` includes **optional [[parser]]** (see `parser.py`). Somebody ill will prefer Lisp syntax, I myself prefer pythonic syntax which will be shown here. If you have a lot of fun with Java or C++ it's your turn to adapt the input format you want.
+On the other side, Python syntax requires a lot of additional input, for example, you must create every object obviously, including [[primitives|Primitive]] and [[operators|Operator]]. So, to make life a bit easier, `metaL` includes **optional [[parser]]** (see `parser.py`). Somebody ill will preach Lisp syntax, I myself prefer pythonic syntax which will be shown here. If you have a lot of fun with Java or C++ it's your turn to adapt the input format you want.
 
